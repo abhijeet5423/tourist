@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import "./styles/Navbar.css";
+import "./styles/navbar.css";
 import { FaMoon, FaSun, FaBars, FaTimes, FaPlaneDeparture } from "react-icons/fa";
 
 export default function Navbar() {

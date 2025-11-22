@@ -1,5 +1,5 @@
 import React from "react";
-import "./styles/Footer.css";
+import "./styles/footer.css";
 import { FaInstagram, FaFacebookF, FaTwitter, FaGlobe } from "react-icons/fa";
 import footerVideo from "../assets/footer.mp4"; // ✅ Import video here
 
